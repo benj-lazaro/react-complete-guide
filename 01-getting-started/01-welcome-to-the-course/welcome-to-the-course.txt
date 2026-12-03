@@ -1,0 +1,7 @@
+Welcome To The Course
+---------------------
+- Learn React from the ground-up
+    - Step-by-Step
+    - By diving deeper & deeper
+    - By building multiple, beautiful, realistic demo projects
+    - Learning from theory & in practice
