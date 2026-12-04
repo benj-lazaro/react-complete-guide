@@ -1,0 +1,46 @@
+React.js Vs Vanilla JavaScript. Why Use React?
+----------------------------------------------
+- Comparison between two (2) demo web apps using CodeSandbox
+    - React (https://codesandbox.io/p/sandbox/react-vs-vanilla-demo-uc08fv?file=%2Fsrc%2FApp.js)
+        - Contains three (2) important files
+            - index.html = contains a single HTML element <div> w/ an attribute "id" of root
+            - index.js = selects the HTML element <div> & React controls it from hereon
+            - App.js = contains a blend HTML elements, JavaScript code & some dynamic elements
+
+    - Vanilla JavaScript (https://codesandbox.io/p/sandbox/vanilla-js-demo-6049kj?file=%2Findex.js)
+        - Contains two (2) important files
+            - index.html = contains the HTML mark-up
+            - index.js = contains the logic 
+
+    - BOTH demos have identical features
+        - Renders three (3) tabs
+            - Why React?
+            - Core features
+            - Related Resources
+
+        - Each tab when clicked
+            - Renders a corresponding bulleted content
+
+
+- When working w/ React
+    - It is writing code in a Declarative way (or Declarative UI programming)
+    
+    - It requires to define the target UI state(s)
+        - NOT the steps to get there
+        - React will figure out & perform the necessary steps
+
+    - It is pretty lean (less code)
+        - React (using JavaScript under-the-hood) takes care of updating the UI
+    
+
+- When working w/ JavaScript
+    - It is writing code in an Imperative way
+
+    - It requires to define the steps first
+        - NOT the goal (end result)
+
+    - This makes the simple JavaScript demo
+        - Cumbersome & difficult to maintain
+        - It took a lot of steps in order to get the desired behavior
+    
+    - Adding & handling a 4th button could become unnecessary complex
