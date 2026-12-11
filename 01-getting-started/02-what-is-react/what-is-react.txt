@@ -1,20 +1,30 @@
 What Is React.js? And Why Would You Use It?
 -------------------------------------------
 - React is a JavaScript library for web & native user interfaces
-    - It is simply a library for building user interfaces (UI)
+    - Simply a library for building user interfaces (UI)
     - Website (https://react.dev/)
 
 
 - Why use it?
+    - React offers
+        - Super smooth transitions & instant feedback
+            - Similar to that of a mobile app
+        
+        - Eliminates the effect of waiting a new page to load
+
     - React builds up on JavaScript
         - Using React-specific JavaScript code
+        
         - JavaScript works behind-the-scene
+            - Updates the page's content & the UI w/out reloading the page
 
-    - React displays & manages the website's content & UI
+    - Implementing offered features of React in vanilla JavaScript
+        - While it is an option, it is NOT a great one
 
-    - Working on vanilla JavaScript alone is typically NOT a great option
-        - Writing complex JavaScript code quickly becomes cumbersome
-        - It can be more error-prone when building complex UI
-        - It can be hard to edit / maintain
-        - React offers a simple mental model
+        - Writing complex JavaScript code (app / UI) quickly becomes cumbersome
+            - It requires writing more code
+            - It can be more error-prone
+            - It is often hard to maintain & edit
+            - It would NOT be a realistic option to consider
 
+        - React offers a simpler (& better) mental model
