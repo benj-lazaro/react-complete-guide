@@ -1,43 +1,46 @@
 React.js Vs Vanilla JavaScript. Why Use React?
 ----------------------------------------------
-- Comparison between two (2) demo web apps using CodeSandbox
+- Comparison between two (2) demo web apps hosted on CodeSandbox
     - React (https://codesandbox.io/p/sandbox/react-vs-vanilla-demo-uc08fv?file=%2Fsrc%2FApp.js)
         - Contains three (2) important files
-            - index.html = contains a single HTML element <div> w/ an attribute "id" of root
-            - index.js = selects the HTML element <div> & React controls it from hereon
-            - App.js = contains a blend HTML elements, JavaScript code & some dynamic elements
+            - public/index.html = contains a single HTML element <div> w/ an attribute "id" of root
+            - src/index.js      = selects the HTML element <div> & then React takes controls of it
+            - src/App.js        = contains JavaScript XML (JSX) code; a blend of HTML elements & JavaScript
 
     - Vanilla JavaScript (https://codesandbox.io/p/sandbox/vanilla-js-demo-6049kj?file=%2Findex.js)
         - Contains two (2) important files
-            - index.html = contains the HTML mark-up
-            - index.js = contains the logic 
+            - index.html    = contains the HTML elements rendered on the DOM
+            - index.js      = contains the logic 
 
-    - BOTH demos have identical features
-        - Renders three (3) tabs
-            - Why React?
-            - Core features
-            - Related Resources
+    - BOTH demos have the following identical features
+        - Renders three (3) tabs namely
+            - "Why React?"
+            - "Core features"
+            - "Related Resources"
 
         - Each tab when clicked
-            - Renders a corresponding bulleted content
+            - Renders a corresponding bulleted content in the DOM
 
 
 - When working w/ React
-    - It is writing code in a Declarative way (or Declarative UI programming)
+    - You are writing Declarative code
+        - Also referred as Declarative UI programming
+        - Define the goal, NOT the steps
     
-    - It requires to define the target UI state(s)
+    - Require defining the target UI state(s)
         - NOT the steps to get there
         - React will figure out & perform the necessary steps
 
-    - It is pretty lean (less code)
-        - React (using JavaScript under-the-hood) takes care of updating the UI
-    
+    - Result to pretty lean (less) code
+        - React (uses JavaScript under-the-hood) takes care of updating the UI
+   
 
 - When working w/ JavaScript
-    - It is writing code in an Imperative way
+    - You are writing Imperative code
+        - Define the steps, NOT the goal
 
-    - It requires to define the steps first
-        - NOT the goal (end result)
+    - Require defining the steps needed 
+        - To reach the goal
 
     - This makes the simple JavaScript demo
         - Cumbersome & difficult to maintain
