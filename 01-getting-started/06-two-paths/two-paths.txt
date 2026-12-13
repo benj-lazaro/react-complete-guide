@@ -1,0 +1,32 @@
+The Two Ways (Paths) Of Taking This Course
+------------------------------------------
+- This course offers two (2) possible paths
+    - Standard Path
+        - Recommended for most students
+
+        - Start w/ lecture 1 in section 1
+
+        - Complete the course
+            - Lecture by lecture
+            - Section by section
+
+        - Learn React from the ground-up & in great detail
+
+
+    - Summary Path
+        - If you have limited time
+
+        - Offers a complete "Summary" section
+            - Quick overview & introduction to React
+
+        - Provides a good overview
+            - Basic & advanced React concepts
+
+        - Many more advanced concepts will be left out
+            - Lack deep dive explanations
+            - Explore less best practices & patterns
+
+        - Serves as a great refresher after finishing the course
+            - Completing the course using the Standard Path
+
+        
