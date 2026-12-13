@@ -1,0 +1,27 @@
+About This Course & Course Outline
+----------------------------------
+- This course is both huge & highly modular one
+    - Go through sequentially
+    - Cherry pick sections that are of interest
+
+
+- The course starts w/ "Getting Started"
+    - Succeeding section "JavaScript Refresher" can be skipped
+
+    - Next are the React Essentials
+        - Base essentials
+        - Deep essentials
+        - Practice essentials
+
+        - NOTE: These sections provide a solid React foundation
+            - Teaches the core concepts every React developer MUST KNOW
+
+    - Next are advanced & deep dive specific concepts
+    
+
+- NOTE: It is beneficial to sequentially go through the course
+    - Based on the curriculum's outline
+
+    - Cherry pick sections ONLY
+        - If you have previous React knowledge
+        - Skip section(s) that you already know
