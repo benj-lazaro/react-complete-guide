@@ -1,0 +1,33 @@
+Editing First React App
+-----------------------
+- Writing our 1st React code
+    - Despite NOT knowing React yet
+    
+    - Based on the demo app hosted at CodeSandbox
+        - Demo app (https://codesandbox.io/p/sandbox/first-react-app-start-7ec9fd)
+    
+    - Add a 4th button (tab)
+        - Named "React VS JS"
+
+        - When clicked
+            - Render the 4th element (added) to the array "content"
+            - Located at index 3
+
+    - PERSONAL NOTE: CodeSandbox requires an account in order to fork & edit demo app
+
+
+- On the demo app (App.js)
+    - Copy the last HTML element <button>
+        - Paste it prior to the close HTML element </menu>
+
+
+    - Change "Related Resources" to "React VS JS"
+        - Change the assigned value to activeContentIndex from 2 to 3
+        - Change the passed argument value to setActiveContentIndex from 2 to 3
+
+    - Save the changes
+        - Automatically (or manually) reload the demo app
+
+        - A new 4th button named "React VS JS" is added
+            - When clicked, renders teh 4th element of the array "content"
+
