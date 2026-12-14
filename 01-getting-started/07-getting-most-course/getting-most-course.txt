@@ -1,0 +1,44 @@
+Getting The Most Out Of This Course
+-----------------------------------
+- Meet the course pre-requisites
+    - Basic web dev & JavaScript knowledge
+    
+    - Use the JavaScript refresher (if needed)
+        - This will NOT replace a complete JavaScript course
+
+
+- Watch the videos
+    - Watch the videos at your pace
+
+    - Slow or speed it up
+        - Based on one's preference
+
+    - Pause or re-watch videos as needed
+        - This is a video-on-demand course
+
+    - Repeat entire section if needed
+        - NOTE: This is a NORMAL part of learning
+
+    - Do NOT rush it
+
+
+- Practice (what you've just learned)
+    - Complete coding exercises
+
+    - Pause the video & practice on your own
+
+    - Build your own dummy demo projects
+        - Helps learn & master React
+
+
+- Help yourself and others
+    - Use (i.e. view) attached code when stuck
+        - Github Repo (https://github.com/academind/react-complete-guide-course-resources)
+        
+        - Compare code snapshots to one's own code
+    
+    - Ask (or answer questions) in the Q&A section
+        - By helping other solve problems 
+        - It enforces the application of what is/was learned
+
+    - Find fellows developers on Discord
