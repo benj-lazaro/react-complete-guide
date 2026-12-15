@@ -1,0 +1,12 @@
+Why Do You Need A Special Project Setup
+---------------------------------------
+- The reason behind a "complex" project setup is
+    - To convert JSX (JavaScript XML) code of a React app
+        - To an optimized JavaScript that runs efficiently on browsers
+        - As JSX code is NOT natively supported by browsers
+
+    - Build tools like Vite
+        - Handles the React code's transformation & optimization
+            - Provides a local development & hosting environment
+        
+        - Offers a pretty straight-forward setup
