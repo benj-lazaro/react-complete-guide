@@ -1,0 +1,139 @@
+Creating React Projects
+-----------------------
+- To quickly create a React project using CodeSandbox
+    - Launch the default browser
+
+    - On the browser's address bar
+        - Type "react.new"
+
+    - Creates a new React project on CodeSandbox
+        - URL (https://codesandbox.io/p/sandbox/react-new?utm_source=dotnew)
+
+        - Sets up the development environment
+            - Installs software dependencies on your behalf
+    
+    - NOTE: Quite useful on computers w/ user accounts that
+        - Does NOT have administrative privileges to install software locally
+
+    - IMPORTANT: CodeSandbox REQUIRE a user account
+        - In order to edit the created React project
+
+
+- To locally create a React project
+    - Install the latest Node.js (LTS version)
+        - Website (https://nodejs.org/en)
+        - NOTE: It is assumed that VS Code is the chosen code editor
+
+    - Use the Vite build tool
+        - Provides a faster & leaner dev environment for modern web projects
+
+    - Open VS Code's integrated terminal
+        - Create a React project using Vite via npm
+
+            npm create vite@latest <project_name>
+
+        - Launches a series of questions
+            - Helps customize the React project
+            - Select the appropriate software dependencies
+
+        - Install software dependencies
+
+            npm install
+
+        - To locally start the React project
+
+            npm run dev
+
+        - Click URL listed in the "Local" field
+            - Launches the default browser
+            - Loads the React app
+
+        - NOTE: Any saved changes on the React code
+            - Immediately rendered on the browser's DOM
+
+        - To terminate the running React project
+            - Press "CTRL + C"
+
+
+- To create a React project locally (alternative)
+    - Install the latest Node.js (LTS version)
+
+    - Use the "Create React App" (CRA) build tool 
+        - Officially supported way of creating a single page React application
+        - Reference (https://create-react-app.dev/docs/getting-started/)
+
+    - Open VS Code's integrated terminal
+        - Create a React project using CRA via npx
+
+            npx create-react-app my-app
+
+        - To locally start the React project
+
+            cd my-app
+
+            npm start
+
+
+- PERSONAL NOTE:
+    - CRA build tool
+        - Sets everything fast at the cost of configuration options
+
+    - Vite built tool
+        - Sets everything fast w/out CRA's black-boxed configuration options
+        - Allows configuration changes as the React app grows
+        - Preferred by most developers
+
+
+- The author will provide two (2) starting projects throughout the course:
+    - CodeSandbox setup
+    - Local setup
+
+
+- On the practice project
+    - Launch VS Code integrated terminal
+
+    - Create a React project named "react-project"
+
+        npm create vite@latest react-project
+
+    - Answer the following questions
+        - Install "create-vite@8.4.1"
+            - Answer "y"
+
+        - Select a framework:
+            - Use arrow keys
+            - Select "React"
+
+        - Select a variant:
+            - Use arrow keys
+            - Select "JavaScript"
+
+        - Which linter to use?
+            - Use arrow keys
+            - Select "ESLint"
+
+        - Add Vite DevTools?
+            - Use arrow keys
+            - Select "No"
+
+        - Install with npm and start now?
+            - Use arrow keys
+            - Select "No"        
+
+        - NOTE: Creates the scaffolding project
+
+    - Install software dependencies
+
+        cd react-project
+        npm install
+
+    - Locally run the React project
+
+        npm run dev
+
+    - NOTE: Click the generated URL in the "Local" field
+        - Launches the default browser
+        - Loads the created React app
+
+    - Terminate the React project
+        - Press "CTRL + C"
