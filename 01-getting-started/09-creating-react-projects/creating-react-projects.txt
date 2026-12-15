@@ -76,15 +76,27 @@ Creating React Projects
 
 - PERSONAL NOTE:
     - CRA build tool
-        - Sets everything fast at the cost of configuration options
+        - Sets everything fast 
+            - At the cost of configuration options
+        
+        - Uses Webpack under the hood
+            - Webpack bundles the entire application code before serving
+            
+            - A large codebase takes time 
+                - To spin the development server 
+                - To reflect the changes made
+
+            - Reference (https://semaphore.io/blog/vite#:~:text=Unlike%20CRA%2C%20Vite%20does%20not,what%20can%20make%20CRA%20slow.)
 
     - Vite built tool
         - Sets everything fast w/out CRA's black-boxed configuration options
-        - Allows configuration changes as the React app grows
-        - Preferred by most developers
+            - Allows configuration changes as the React app grows
+
+        - It is a next-gen build tool that
+            - Focuses on speed & performance
 
 
-- The author will provide two (2) starting projects throughout the course:
+- The author provides two (2) starting project options throughout the course:
     - CodeSandbox setup
     - Local setup
 
