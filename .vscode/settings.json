@@ -1,3 +1,6 @@
 {
-  "cSpell.words": ["Vite"]
+  "cSpell.words": [
+    "Vite"
+  ],
+  "git.ignoreLimitWarning": true
 }

@@ -1,0 +1,38 @@
+Starting Project
+----------------
+- Attached on this lesson is the starting project
+    - CodeSandbox (https://codesandbox.io/s/javascript-refresher-start-rytt3j)
+    - Local
+
+
+- The attached starting project 
+    - Write code that outputs content in the browser's console
+
+    - Focuses on refreshing JavaScript core knowledge
+        - It is NOT about building some super fancy JavaScript-based project
+        - To have the essentials needed in building React apps
+
+
+- On the starting project
+    - Unzip the attached starting project file
+
+
+    - Install software dependencies using npm
+
+        npm install
+
+    
+    - Start up the project
+
+        npm start
+
+
+    - Click the generated URL
+        - On the line "Server running at http://localhost:<port_number>
+
+
+    - Launches the default browser
+        - Loads the starting project web app
+
+
+    - Press "CTRL + C" to terminate the web app
