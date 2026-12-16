@@ -1,0 +1,15 @@
+Module Introduction
+-------------------
+- This section is recommended if:
+    - You have NOT write JavaScript code in a while
+    - You do NOT have a lot of experience in JavaScript
+    
+    - Otherwise, it is OPTIONAL
+        - It does NOT REPLACE a course on JavaScript fundamentals
+        - It revisits crucial JavaScript concepts for building React apps
+
+
+- This section covers:
+    - JavaScript core syntax & rules
+    - Essential & modern JavaScript features
+    - Key features of JavaScript used in writing React apps
