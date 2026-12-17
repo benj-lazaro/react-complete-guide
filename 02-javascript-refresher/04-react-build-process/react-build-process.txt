@@ -1,0 +1,18 @@
+React Projects Use A Build Process
+----------------------------------
+- Raw (unprocessed) React code will NOT execute in the browser
+    - JSX code is NOT a default JavaScript feature
+
+    - It needs to be transformed into JavaScript
+        - In order to execute in the browser
+
+
+- React code is NOT OPTIMIZED for production
+    - Build tools (e.g. CRA or Vite) offers built-in optimization w/o
+        - The need for a custom setup or tweaking
+
+    - However, needs Node.js to be installed
+        - The "npm" handles the download & installation of software dependencies & packages
+        - The "npx" handles the creation of projects
+        - The "node" handles the behind-the-scene transformation & optimization, respectively
+
