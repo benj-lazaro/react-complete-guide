@@ -1,0 +1,21 @@
+Adding JavaScript To A Page & How React Projects Differ
+-------------------------------------------------------
+- To add a JavaScript file into a web page
+    - It uses the HTML tag <script>
+        - Followed by the attribute "src"
+            - Then the external JavaScript file
+
+        - An optional 2nd attribute "defer"
+            - Executes the JavaScript file ONLY after the HTML page is parsed
+
+        - An optional 2nd attribute "type"
+            - Assigned w/ the value of "module"
+
+            - Treats the JavaScript file as a module that allows
+                - To import a function / method from a separate JavaScript file
+                - Using the keyword "import"
+
+            
+- To add a React file into a web page
+    - It does NOT use the HTML tag <script>
+        - Instead it has its own build process
