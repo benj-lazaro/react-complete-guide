@@ -5,18 +5,18 @@
 
         export let <variable_name> = <assigned_value>;
 
-        - NOTE: Multiple named exports per file is ALLOWED
+    - NOTE: Multiple named exports per file is ALLOWED
 
 
     - On the JavaScript file that imports a named export:
 
         import { <variable>, <function> } from "<path>/<filename>.js";
 
-        - IMPORTANT: The HTML document that loads the main JavaScript file
-            - Use the HTML attribute "type"
-            - Assign the value of "module"
+    - IMPORTANT: The HTML document that loads the main JavaScript file
+        - Use the HTML attribute "type"
+        - Assign the value of "module"
 
-            <script src="<path>/<file>.js" type="module"></script>
+        <script src="<path>/<file>.js" type="module"></script>
 
 
 - To perform a export default
@@ -24,8 +24,8 @@
 
         export default <assigned_value>;
 
-        - NOTE: ONLY one (1) export default per file is ALLOWED
-            - Mixing it w/ other named exports is ALLOWED
+    - NOTE: ONLY one (1) export default per file is ALLOWED
+        - Mixing it w/ other named exports is ALLOWED
 
 
     - On the JavaScript file that imports a named export:
@@ -38,8 +38,7 @@
 
         import * as <javascript_object> from "<path>/<filename>.js";
 
-        - NOTE: The export default is accessed under the property name "default"
-
+    - IMPORTANT: The export default is accessed under the property name "default"
 
     - NOTE: The keyword "as" can also be used for assigning an alias to a named export value
 
