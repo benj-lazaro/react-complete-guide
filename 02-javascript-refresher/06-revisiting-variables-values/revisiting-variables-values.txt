@@ -1,0 +1,74 @@
+Revisiting Variables & Values
+-----------------------------
+- Different types of values
+    - String
+        - Text values
+        - Wrapped w/ a single or double quotes
+        - Can also be created w/ backticks "`"
+
+    - Number
+        - Positive or negative
+        - With decimal point (float) or w/out it (integer)
+
+    - Boolean
+        - True or false
+        - A simple "yes" or "no" value type
+        - Typically used in conditions
+
+    - Null & undefined
+        - "There is NO value"
+        - "undefined"   = default value if NO value was assigned
+        - "null"        = EXPLICITLY assigned by the developer (reset value)
+
+    - Objects
+
+
+    - NOTE: A value can be created (in JavaScript) when you need them
+        - Assigning to a variable (or constant)
+        - Passing as an argument to a built-in or user-defined function
+
+
+- A variable is simply a data container
+    - Where a value is stored & assigned w/ a name (identifier) given by the developer
+    
+    - The identifier is (later) referenced whenever
+        - The assigned value needs to be accessed
+
+    - Offers reusability
+        - Stored a value in a variable ONCE
+        - Use it (variable) as often & in as many places (w/in the code base) as needed
+
+    - Offers readability
+        - Organizes the code base over several lines
+        - Rather than cramming everything into a single line of code
+
+    - Created w/ the keyword "let"
+        - Followed by a (developer-defined) name or identifier
+        - The "=" operator
+        - Assigned initial value
+
+    - Variable identifier rules
+        - #1: Must NOT contain whitespace or special characters except "$" & "_"
+
+        - #2: May contain numbers BUT must NOT START w/ a number
+
+        - #3: Must NOT clash w/ JavaScript reserved words
+
+        - #4: Should use camelCasing
+
+        - #5: Should describe what the "thing" it identifies contain or does
+
+
+- A constant is also a data container
+    - The assigned value can NOT be re-assigned w/ a new value
+
+    - Created w/ the keyword "const"
+        - Followed by a (developer-defined) name or identifier
+        - The "=" operator
+        - Assigned a value that can NOT be changed
+
+    - Re-assigning a value to a constant
+        - Flags an "Uncaught TypeError: Assignment to constant variable."
+
+    - NOTE: A constant is used for an assigned value that is NOT intended
+        - To be re-assigned w/ a new value at a later time
