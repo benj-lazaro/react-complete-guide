@@ -1,0 +1,11 @@
+Revisiting Operators
+--------------------
+- Mathematical operators
+    - "+", "=", "*", "/" & "=" operators    
+    - The "+" operator can also be used for concatenating string values
+
+
+- Comparison operators
+    - ">", "<", ">=", "<="
+    - Used for evaluating a conditional expression
+    - Returns a boolean value of "true" or "false"
