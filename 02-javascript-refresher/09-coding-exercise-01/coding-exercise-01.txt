@@ -1,0 +1,13 @@
+Coding Exercise 01: Working With Functions
+------------------------------------------
+- Your task is to write a new function that 
+    - Should be named combine and have the following characteristics:
+        - Accept three input values
+
+        - Calculate a new value based on the three input values: 
+            
+            a * b / c 
+        
+        - If a, b & c are the input values
+
+    - Return the calculated result
