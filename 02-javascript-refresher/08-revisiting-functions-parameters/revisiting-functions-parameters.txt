@@ -1,0 +1,74 @@
+Revisiting Functions & Parameters
+---------------------------------
+- A function is created
+    - Using the keyword "function"
+        - Followed by a name
+            - Based on what the function does
+            - Using the camelCase naming convention
+        
+        - Then a pair of "( )" that
+            - Holds the parameter list
+
+        - Lastly, a pair of "{ }" that
+            - Contains the function's logic
+
+        function <name>(<parameter_list>) {
+            // function's logic
+        }
+
+
+    - Using the Arrow function syntax
+        - Followed by a pair of "( )" that
+            - Holds the parameter list
+
+        - Then an arrow using the characters "=>"
+            - NO space in-between the two (2) characters
+
+        - Lastly, a pair of "{ }" that
+            - Contains the function's logic
+
+        const <variable_name> = (<parameter_list>) => {
+            // function's logic
+        }
+
+
+- A function is NOT executed immediately
+    - But rather at some point in the future
+        - By calling / invoking it by name followed by a pair of "( )"
+
+    - It can be called as often as needed
+
+
+- A function's parameter(s) is considered as
+    - Input value(s) passed into a function
+        - Each parameter is separate by a ","
+
+    - The input value(s) are made available ONLY inside a function
+
+
+- Assigning default value to a parameter variable
+    - On the selected parameter variable
+        - Use the "=" operator
+        - Followed by a default value
+
+        function <name>(<parameter_variable>, <parameter_variable> = <default_value> ) {
+            // function's logic
+        }        
+
+    - The default value will be used when a function is
+        - Called w/out passing a value to the corresponding parameter variable
+
+    - Providing a value to the corresponding parameter variable
+        - Overrides the assigned default value
+
+
+- A function returns a value
+    - Using the keyword "return"
+        - Followed by a variable or a value
+
+    - IMPORTANT: Only ONE (1) "return" statement is ALLOWED
+
+    - A function that does NOT use a "return" statement
+        - IMPLICITLY returns an "undefined" value
+
+    - The returned value can be assigned to a constant or a variable
