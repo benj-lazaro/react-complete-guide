@@ -1,0 +1,32 @@
+Arrow Functions
+---------------
+- Defining a function using the Arrow function syntax
+    - A pair of "( )" that
+        - Holds the parameter list
+
+    - Then an arrow comprised from characters "=>"
+        - NO whitespace between the two (2) characters
+
+    - Followed by a pair of "{ }" that
+        - Contains the function's logic
+
+    - NOTE: A popular syntax when dealing w/ an Anonymous function
+
+        (<parameter_list>) => {
+            // Function's logic
+        }
+
+    - An Anonymous function can also be defined
+        - Using the keyword "function"
+        - NOT assigning a name
+        - Often prefixed w/ the keywords "export" & "default"
+
+        export default function (<parameter_list>) {
+            // Function's logic
+        }
+
+        - NOTE: Using the Arrow function syntax makes it shorter
+
+        export default (<parameter_list>) => {
+            // Function's logic
+        }
