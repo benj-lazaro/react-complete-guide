@@ -1,0 +1,32 @@
+More On Arrow Function Syntax
+-----------------------------
+- A couple of Arrow function syntax shortcuts
+    - Omitting the pair of "( )" from the parameter list
+        - For an Arrow function w/ EXACTLY one (1) parameter variable
+
+            <parameter_variable> => {
+                // Function's logic
+            }
+
+        - IMPORTANT: MUST NOT OMIT the pair of "( )":
+            - An Arrow function w/ NO parameter variable
+            - An Arrow function w/ more than one (1) parameter variables
+
+        
+    - Omitting the pair of "{ }" from the function's body
+        - For an Arrow function that ONLY contains a "return" statement
+        
+        - NOTE: It also omits the keyword "return"
+            - Leaving the expression to be returned from the function
+
+            <parameter_variable> => <expression>;
+
+        - IMPORTANT: When returning a JavaScript object instead of an expression
+            - Enclose the JavaScript object w/in a pair of "( )"
+
+            <parameter_variable> => ({<javascript_object>});
+
+            - Informs the JavaScript Engine that the pair of "{ }"
+                - Are NOT there to define a function body
+                - Instead to create an object that will be returned by the Arrow function
+
