@@ -1,0 +1,84 @@
+Revisiting Objects & Classes
+----------------------------
+- Objects can be used to group multiple (related) values together
+    - Placed w/in a pair of "{ }"    
+    - Contains key-value pairs
+        - The property (i.e. key) name follows the camelCase naming convention
+        - Followed by a ":"
+        - Then the corresponding assigned value
+
+        {
+            <property_name>: <value>,
+            <property_name>: <value>,
+            ...
+        }
+
+    - A function that is stored as a value to a property
+        - Will be referred as a method
+
+        {
+            <property_name>: <value>,
+            <property_name>: <value>,
+            <function_name>(<parameter_list>) {
+                // function's body
+                },
+        }
+
+        - To access/execute an object's method
+
+            <object_name>.<method_name>();
+
+    - To access a specific property (i.e. key) value using the dot notation
+
+        <object_name>.<property_name>
+
+
+    - The keyword "this"
+        - Help access properties of the object it is referencing
+
+
+- To create a JavaScript object
+    - Using the JavaScript object literal syntax
+        - Grouping related data together
+
+    - Using a Class
+        - Serves as a blueprint for creating an object
+        
+        - It uses the keyword "class"
+            - Followed by a name 
+                - The 1st letter MUST be capitalized
+
+            - Then a pair of "{ }"
+            - Inside contains a list of key-value pairs
+
+            class <class_name> {
+                <function_name>(<parameter_list>) {
+                    // function's body
+                    },
+            }
+        
+        - In addition, a Class can also have a Constructor method
+            - Calls the function "constructor()"
+
+            - Used for accepting parameters passed to the Class
+                - Assigned to corresponding properties referenced by the keyword "this"
+
+            class <class_name> {
+                constructor(<parameter_list>) {
+                    this.<property_name> = <parameter_variable>;
+                    this.<property_name> = <parameter_variable>;
+                };
+
+                <function_name>(<parameter_list>) {
+                    // function's body
+                    },
+            }
+
+
+- To create (instantiate) a new object from a Class
+    - Use the keyword "new"
+    - Followed by a Class name
+    - Then a pair of "()"
+        - Pass argument value(s) into the pair of "()"
+        
+        const <object_name> = new <class_name>(<argument_value(s)>);
