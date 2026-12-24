@@ -1,0 +1,9 @@
+Coding Exercise 02: Array Methods
+---------------------------------
+- Your task is to add the missing logic to a "transformToObjects()" function that 
+    - Should transform a list of numbers into a list of JavaScript objects
+
+    - In the newly returned array
+        - Every object must have a "val" key and the input array's number as a value
+
+
