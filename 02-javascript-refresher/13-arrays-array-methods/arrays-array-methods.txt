@@ -1,0 +1,68 @@
+Arrays & Array Methods like ".map()"
+------------------------------------
+- An array is a special-kind of object that
+    - Contains an ordered list of any types of values or elements
+        - Each element is separated by a ","
+
+    - Each element is accessed
+        - By their index value (or position) w/in the array
+    
+    - IMPORTANT: An array follows a zero-based index 
+        - The 1st element is located at index value of 0
+
+
+- To create an array
+    - Using a pair of "[ ]"
+
+        const <array_name> = [<element_1>, ..., <element_n>];
+
+
+- To access an element of an array
+    - Pass the target element's index as an argument value to the pair of "[ ]"
+
+        <array_name>[<index_value>];
+
+    - Returns the element located at the specified index value
+
+
+- Built-in array methods
+    - Method ".push()"
+        - Adds a new element that is passed as an argument value at the end of an array
+
+            <array_name>.push(<new_element>);
+
+    - Method ".findIndex()"
+        - Finds the index of the target element in an array
+
+        - Requires passing an Arrow function as an argument value
+
+        - The Arrow function requires an argument value that
+            - Reference to the current element read from the array
+
+        - Inside the Arrow function
+            - Evaluates an expression that yields a boolean value
+
+            - If the expression evaluates to true
+                - The index value of the current element read is returned
+
+        - NOTE: The index value of -1 means the target element is NOT found
+
+            <array_name>.findIndex((<element>) => <expression_evaluates_to_true>);
+
+
+    - Method ".map()"
+        - Allows to transforms every element of an array into any other kind of element
+
+        - Requires passing an Arrow function as an argument values
+
+        - The Arrow function requires an argument value that
+            - Reference to the current element read from the array
+
+        - Inside the Arrow function
+            - Performs the given open to the current element being read
+
+        - Returns a new array w/ the transformed elements
+
+            <array_name>.map((<element>) => <expression_that_transform_element_read>);
+
+    
