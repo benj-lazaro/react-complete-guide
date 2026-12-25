@@ -1,0 +1,32 @@
+Destructuring
+-------------
+- When destructuring an array
+    - Placing a pair of "[ ]" on the left-hand side of the "=" operator
+        - Extract the elements from an array at the right-hand side of the "="
+        - Assign them to the corresponding variable(s) on the left-hand side of the "="
+
+        const [<variable_1>, ...,  <variable_n>] = [<element_1>, ..., <element_n];
+
+        - NOTE: Any name can be used for the variable(s)
+
+    
+- When destructuring an object
+    - Placing a pair of "{ }" on the left-hand side of the "=" operator
+        - Extract the value from a property of an object at the right-hand side of the "="
+        - Assign them to the corresponding variable(s) on the left-hand side of the "="
+
+        const { <property_name>, ... <property_name>} = {
+                <property_name>: <value>,
+                ...
+                <property_name>: <value>,
+        }
+
+        - NOTE: The variable name(s) MUST be IDENTICAL to the object's property name
+            - However, you can use the alias ":" operator to assign a preferred variable name
+
+        const { <property_name>:<alias_name>, ... <property_name>} = {
+                <property_name>: <value>,
+                ...
+                <property_name>: <value>,
+        }
+
