@@ -1,0 +1,17 @@
+Destructuring In Function Parameter Lists
+-----------------------------------------
+- Destructuring can also be used in a function's parameter lists
+    - If a function accepts an object via its parameter list
+        - Properties of the object can be extracted by destructuring
+        - Make the properties as locally scoped variables 
+
+        // Function declaration
+        function <name>({<property_name>, <property_name>}) {
+            // Internally destructure the property values from the passed object
+            localStorage.setItem("<variable_name>", <property_name>);
+            localStorage.setItem("<variable_name>", <property_name>);
+            ...
+        }
+
+        // Calling the function
+        <function_name>({<property_name>: <value>, <property_name>: <value>, ...});
