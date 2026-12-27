@@ -1,0 +1,21 @@
+Spread Operator
+---------------
+- The Spread operator "..."
+    - Extracts the elements from an array as comma-delimited values that are
+        - Added into a new array as stand-alone elements
+        - Instead of as a nested array element
+
+    - The array from where the extracted elements came from remain untouched
+
+        const <array_one> = [<element_1>, ..., <element_n>];
+        const <array_two> = [<element_1>, ..., <element_n>];
+        const <array_three> = [...<array_one>, ...<array_two>];
+
+    - Extracts the properties from an object as key-value pairs (i.e. properties) that are
+        - Added into a new object as stand-alone properties
+        - Instead of as a nested object value
+
+    - The object from were the extract properties came from remain untouched
+
+        const <object_one> = { <property>: <value>, ...}; 
+        const <object_two> = { <property>: <value>, ...<object_one>};
