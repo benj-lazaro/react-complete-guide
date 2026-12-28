@@ -1,0 +1,31 @@
+Revisiting Control Structures
+-----------------------------
+- The "if" statement is a control structure that
+    - Evaluates a given condition
+        - Executes the enclosed logic if the condition evaluates to true
+
+    - It can chain a "else if"
+        - To execute its logic when the previous condition evaluates to false
+        - NOTE: There is NO limit on the number of "else if" statements
+
+    - It has an optional "else"
+        - Holds the logic when ALL of the preceding condition evaluates to false
+        - NOTE: There is ONLY ONE (1) "else" statement
+
+        if (<conditional_statement>) {
+            // Execute if the condition evaluates to true
+            ...
+        } else if (<conditional_statement>) {
+            // Execute if the preceding condition fail
+        } else {
+            // Execute when ALL of the earlier conditions fail
+        }
+
+
+- The "for..of" loop is a control structure that
+    - Iterate & execute the logic on each element of a collection (e.g. array)
+        
+        for (const <item> of <collection>) {
+            // Logic applied on the current item
+        }
+
