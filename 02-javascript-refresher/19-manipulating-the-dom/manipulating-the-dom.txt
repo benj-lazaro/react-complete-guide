@@ -1,0 +1,9 @@
+Manipulating The DOM
+--------------------
+- The act of manually reaching out to the DOM
+    - Selecting & manipulating its elements at run-time is a strength of JavaScript
+        - The manual work is NOT performed when working w/ React
+    
+    - React code is written in a declarative way
+        - It performs the manual work on our behalf
+    
