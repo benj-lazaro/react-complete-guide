@@ -1,0 +1,35 @@
+Using Functions As Values
+-------------------------
+- Passing function as value to another function
+    - It is a JavaScript feature that is useful in learning React
+
+    - A function that will be passed as an argument value to another function
+        - When declared in advanced
+
+        - ONLY the function's name (i.e. handler) needs to be passed
+            - Does NOT include the pair of "( )"
+            
+            - Doing so will IMMEDIATELY EXECUTE the function 
+                - The return value will be passed as the argument value instead
+                - NOT the function
+
+            // Declares the function
+            <function_passed_as_argument>() {
+                // Function body
+            }
+
+            // Passes the function as an (argument) value to another function
+            <function_name>(<function_passed_as_argument>) {
+                // Function body
+            }
+
+    - Declaring an Array function that will be passed as an argument value
+        - On another function's parameter list
+
+        - It does NOT IMMEDIATELY EXECUTE the Arrow function
+            - It simply defines it on another function's parameter list
+
+    - IMPORTANT: Passing function as an argument value to another function is
+        - NOT LIMITED to built-in function (e.g. setTimeout())
+        - It includes user-defined functions as well
+    
