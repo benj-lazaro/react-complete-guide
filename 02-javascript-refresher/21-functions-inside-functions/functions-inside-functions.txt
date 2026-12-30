@@ -1,0 +1,9 @@
+Defining Functions Inside Of Functions
+--------------------------------------
+- Defining a function w/in a function
+    - The inner function is limited w/in the scope of the external function
+
+    - It is NOT commonly implemented in JavaScript
+        - However, common when writing in React
+
+    
