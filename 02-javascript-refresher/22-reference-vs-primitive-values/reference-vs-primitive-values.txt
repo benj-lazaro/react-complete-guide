@@ -1,0 +1,40 @@
+Reference VS Primitive Values
+-----------------------------
+- Primitive values includes
+    - Boolean, String, Number
+    
+    - JavaScript does NOT allow these values to be edited
+        - It can be overwritten w/ a new value using the "=" operator
+        - The previous value (stored in memory) is discarded
+
+    - When working w/ methods to manipulate the existing value
+        - Ends up creating a new value instead
+        - The new value overwrites the previous value w/ the "=" operator
+        - The previous value is discarded
+
+    - IMPORTANT: When working w/ a primitive value
+        - JavaScript ALWAYS creates a new value
+        - It does NOT ALLOW to edit the existing value
+
+
+- Reference values includes
+    - Array, Object
+
+    - JavaScript allow these values to be edited (i.e. mutated)
+        - It updates & NOT overwrites the existing value
+
+    - A primitive value is NOT directly stored in a constant / variable
+        - It stores the memory address where the reference value is located
+
+    - When manipulating a reference value
+        - The stored value gets updated w/out overwriting the previous stored value
+        - The memory address remains UNCHANGED
+    
+    - When storing a reference value in a "const"
+        - JavaScript allows a reference value to be manipulated
+        
+        - Due to the memory address of a reference value being stored
+            - NOT the actual primitive value
+
+        - It prevents from assigning a brand-new primitive value that
+            - Overwrites the stored memory address of a current reference value 
