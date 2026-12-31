@@ -1,0 +1,193 @@
+Next-Gen JavaScript Summary
+---------------------------
+- Keywords "let" & "const"
+    - Basically replaced the keyword "var"
+    - Reference (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+    - Reference (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+
+
+- ES6 Arrow function
+    - A different way of creating a function
+    - It offers a shorter syntax
+    - It keeps the scope of the keyword "this"
+
+    - IMPORTANT:
+        - When defining an Arrow function w/ NO parameter variable(s)
+            - ALWAYS use a pair of "( )"
+
+            const <name> = () => {
+                // Function body
+            };
+
+        - When defining w/ an EXACTLY one (1) parameter variable
+            - You may omit the pair of "( )"
+
+            const <name> = <parameter_variable> => {
+                // Function body
+            };
+
+        - When defining w/ an EXACTLY one (1) parameter & JUST RETURNS a value
+            - You may omit BOTH pair of "( )" & "{ }"
+
+            const <name> = <parameter_variable> => <return_statement>;
+
+
+- Exports & Imports
+    - To access data or a function in another file
+        - Requires the keyword "export"
+            - To make data or a function available publicly
+        
+        - Requires the keyword "import"
+            - To get access to the exported function
+
+    - Two (2) different types of exports
+        - Default export
+            - Uses the keyword "export"
+            - Followed by the keyword "default"
+            - Then the name of the exported function
+
+            export default <data_or_function_name>;
+
+            - IMPORTANT: A file can contain ONLY ONE (1) default export
+
+        - Named export
+            - Uses the keyword "export"
+            - Then the name of the exported data or function
+            
+            export <data_or_function_name>;
+
+    - Importing default exports
+        - Uses the keyword "import"
+        - Followed by a name of your choice
+        - The keyword "from"
+        - Then path of the JavaScript file where the exported data or function is located
+
+            import <name_of_your_choice> from './<path>/<filename>.js';
+
+    - Importing named exports
+        - Uses the keyword "import"
+
+        - A pair of "{ }"
+            - Inside the name of the exported data or function
+                - If more than one; each exported item is separated by a ","
+
+        - The keyword "from"
+
+        - Then path of the JavaScript file where the exported data or function is located    
+
+            import { <function_name>, ... } from './<path>/<filename>.js';
+
+    - Importing named exports all at once
+        - Uses the keyword "import"
+
+        - An "*"
+            - Imports ALL exported items
+
+        - The keyword "as"
+            - Followed by a collective name of your choice 
+
+        - The keyword "from"
+
+        - Then path of the JavaScript file where the exported data or function is located    
+
+            import * as <name_of_your_choice> from './<path>/<filename>.js';
+
+
+- Classes
+    - Replaces Constructor functions & prototypes
+    
+    - Serves as a blueprint of creating JavaScript objects
+        - Uses the keyword "class"
+            - Followed by a name of your choice
+            - Pair of "{ }"
+            - Inside the pair of "{ }" holds the properties & methods
+
+
+        class <name> {
+            <property_name> = <value>;
+
+            <method>() {
+                // Method body
+            }
+        }
+
+    - The keyword "this" when used w/in a Class
+        - References to that Class
+
+    - To instantiate a Class into a object
+        - Use the keyword "new"
+        - Followed by the Class name
+        - Then a pair of "( )"
+
+        const <object_name> = new <class_name>();
+
+    - To access an object's property or method
+        - Use the dot notation
+
+            <object_name>.<property_name>;
+            <object_name>.<method_name>();
+
+    - To use inheritance in a Class
+        - Use the keyword "extends"
+        - Followed by the name of the parent Class
+
+        class <parent_class> {
+            ...
+        }
+
+        class <child_class> extends <parent_class> {
+            ...
+        }
+
+
+- Spread & Rest Operator
+    - BOTH uses the same "..." syntax
+
+    - The Spread operator
+        - Pulls elements out of an array
+        - Pulls properties out of an object 
+
+        const oldArray = [1, 2, 3];
+        const newArray = [...oldArray, 4, 5];
+
+        const oldObject = {
+            name: 'Max'
+        };
+
+        const newObject = {
+            ...oldObject,
+            age: 28
+        };
+
+            
+    - IMPORTANT: It is an easy way of creating shallow clone of an array or object
+
+
+- Destructuring
+    - Access values of an array or object then assign (each) to variables
+
+        const array = [1, 2, 3];
+        const [a, b] = array;
+
+        const myObj = {
+            name: 'Max',
+            age: 28
+        }
+
+        const {name} = myObj;
+
+    - It is very useful when working with function arguments
+
+        const printName = (personObj) => {
+            console.log(personObj.name);  // Pulls & prints the value of the property "name"
+        }
+
+        printName({name: 'Max', age: 28}); 
+
+    - Alternatively:
+
+        const printName = ({name}) => {
+            console.log(name);  // Pulls & prints the value of the property "name"
+        }
+
+        printName({name: 'Max', age: 28});
