@@ -1,0 +1,8 @@
+Module Resources
+----------------
+- Finished code on CodeSandbox
+    - Reference (https://codesandbox.io/s/javascript-refresher-j56djd)
+
+
+- Finished code snapshot
+    - Github Repo (https://github.com/academind/react-complete-guide-code/tree/02-js-refresher)
